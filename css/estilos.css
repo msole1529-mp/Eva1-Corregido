@@ -1,0 +1,62 @@
+/* ESTILO GENERAL */
+body {
+    background: linear-gradient(to right, #a18cd1, #fbc2eb);
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR (adaptado a Bootstrap real) */
+.navbar {
+    border-bottom: 3px solid #6a0dad;
+}
+
+.nav-link {
+    color: #fbc2eb !important;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* CONTENIDO */
+.container {
+    background: rgba(235, 203, 240, 0.9);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* TÍTULOS */
+.mi-titulo {
+    color: #4b2e83;
+    text-align: center;
+}
+
+/* FORMULARIOS */
+.form-control,
+.form-select {
+    border-radius: 10px;
+}
+
+/* BOTONES */
+.btn-primary {
+    background: #6a0dad;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #4b0082;
+}
+
+/* FOOTER */
+footer {
+    background: #f3a0dc; 
+    border-top: 3px solid #6a0dad;
+    color: #6a0dad;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: #4b0082;
+}

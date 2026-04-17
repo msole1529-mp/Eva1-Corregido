@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <title>Formulario</title>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Patitas</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="servicios.html">Servicios</a> 
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="registro.html">Formulario</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    <h2 class="mi-titulo text-center">Formulario Registro Dueño mascota</h2>
+
+    <form>
+        <input type="text" class="form-control mb-2" placeholder="Nombre Completo" required>
+
+        <input type="number" class="form-control mb-2" placeholder="Edad" required>
+
+        <input type="email" class="form-control mb-2" placeholder="Email" required>
+
+        <input type="tel" class="form-control mb-2" placeholder="Teléfono" required>
+
+        <label>Ingrese fecha de nacimiento</label>
+        <input type="date" class="form-control mb-2" required>
+
+        <select class="form-control mb-2" required>
+            <option value="">Seleccione género</option>
+            <option>Masculino</option>
+            <option>Femenino</option>
+            <option>Otro</option>
+        </select>
+
+        <input type="password" class="form-control mb-2" placeholder="Contraseña" required>
+
+        <button type="submit" class="btn btn-primary w-50 mt-2">Guardar</button>
+    </form>
+</div>
+
+<footer class="text-center p-3 mt-4">
+    <p>
+        Maria Soledad M //
+        <a href="https://github.com/msole1529-mp">GitHub</a>
+    </p>
+</footer>
+
+</body>
+</html>
